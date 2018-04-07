@@ -1,0 +1,2 @@
+### +stats/+topshots parsing
+is parsed from server cmd gstats/wbstats, this cmd is in ETTV demo, but probably there only when some player requests stats, so it cannot be used for parsing match statisctics
